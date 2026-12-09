@@ -1,0 +1,15 @@
+{
+  "model": "Random forest",
+  "columns": [
+    "gr_liv_area",
+    "overall_qual",
+    "year_built",
+    "neighborhood",
+    "full_bath",
+    "bedroom_abvgr"
+  ],
+  "err_lo": -42130.89440293398,
+  "err_hi": 55771.72562209563,
+  "measured_coverage": 0.9058823529411765,
+  "level": 0.9
+}
