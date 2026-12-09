@@ -6,3 +6,9 @@ This is my final project for ECON 3916. I’ll use the Ames Housing dataset to p
 I plan to compare multiple linear regression and a random forest, then build a Streamlit dashboard that displays an estimated sale price and a prediction range.
 
 [Dataset source](https://huggingface.co/datasets/cloderic/ames_iowa_housing)
+
+## Streamlit Dashboard
+
+[View the live Streamlit dashboard](https://ames-housing-rohit.streamlit.app/)
+
+The dashboard compares the predictive performance of the median benchmark, linear regression, and random forest models using cross-validation and held-out test results.
