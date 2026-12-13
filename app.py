@@ -108,7 +108,8 @@ range_data = pd.DataFrame({
 })
 
 range_line = alt.Chart(range_data).mark_rule(
-    strokeWidth=6
+    strokeWidth=6,
+    color="#60A5FA"
 ).encode(
     x=alt.X("Lower:Q", title="Sale Price (USD)"),
     x2="Upper:Q",
@@ -163,7 +164,8 @@ st.subheader("Test MAE with 95% Bootstrap Intervals")
 interval_data = metrics.reset_index()
 
 interval_lines = alt.Chart(interval_data).mark_rule(
-    strokeWidth=3
+    strokeWidth=3,
+    color="#60A5FA"
 ).encode(
     x=alt.X("Model:N", axis=alt.Axis(labelAngle=0)),
     y=alt.Y("95% MAE lower:Q", title="Test MAE (USD)"),
@@ -198,9 +200,9 @@ improvement = (
 
 st.write(
     f"The random forest achieved a test MAE of "
-    f"${rf['Test MAE']:,.0f}, with a 95% bootstrap interval "
-    f"of ${rf['95% MAE lower']:,.0f} to "
-    f"${rf['95% MAE upper']:,.0f}. This represents "
+    f"\\${rf['Test MAE']:,.0f}, with a 95% bootstrap interval "
+    f"of \\${rf['95% MAE lower']:,.0f} to "
+    f"\\${rf['95% MAE upper']:,.0f}. This represents "
     f"a {improvement:.1f}% reduction in MAE relative "
     "to the median benchmark."
 )
