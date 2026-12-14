@@ -12,3 +12,7 @@ I plan to compare multiple linear regression and a random forest, then build a S
 [View the live Streamlit dashboard](https://ames-housing-rohit.streamlit.app/)
 
 The dashboard compares the predictive performance of the median benchmark, linear regression, and random forest models using cross-validation and held-out test results.
+
+## Final Project Video
+
+[Watch the Final Project Presentation on YouTube](https://youtu.be/-TOTg12t0qQ)
